@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">School Life RP</string>
+    <string name="game_title">SCHOOL LIFE RP</string>
+    <string name="game_subtitle">Your School. Your Friends. Your Story.</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_how_to_play">HOW TO PLAY</string>
+    <string name="btn_settings">SETTINGS</string>
+    <string name="btn_about">ABOUT</string>
+    <string name="status_connected">CONNECTED</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_disconnected">DISCONNECTED</string>
+    <string name="interact_prompt_mobile">INTERACT</string>
+    <string name="interact_prompt_desktop">[E] INTERACT</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "School Life RP",
+  "description": "Real-time 3D multiplayer school roleplay game for 7 friends featuring an explorable Indian school campus, private rooms, character selection, chat, emotes, and mini-games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
